@@ -7,7 +7,7 @@ from pathlib import Path
 import boto3
 import pandas as pd
 
-BUCKET = "user-k-benaicha-ece"
+BUCKET = "user-s-bouzoubaa-ece"
 PREFIX = "bigdata_project/processed/"
 CENT = Decimal("0.01")
 

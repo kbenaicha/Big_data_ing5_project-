@@ -7,7 +7,7 @@ import boto3
 import duckdb
 import pandas as pd
 
-BUCKET = "user-k-benaicha-ece"
+BUCKET = "user-s-bouzoubaa-ece"
 PREFIX = "bigdata_project/processed/"
 KEY = PREFIX + "orders_clean.parquet"
 

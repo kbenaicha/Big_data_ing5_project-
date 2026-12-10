@@ -6,7 +6,7 @@ from pathlib import Path
 import boto3
 import pandas as pd
 
-BUCKET = "user-k-benaicha-ece"
+BUCKET = "user-s-bouzoubaa-ece"
 KEY = "bigdata_project/Raw/orders_raw.csv"
 
 endpoint = (
