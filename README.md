@@ -6,31 +6,33 @@
 - Salma Bouzoubaa
 
 ## Prérequis
-Compte Onyxia, Python 3.13, Git et accès à un bucket S3.
+
 Les dépendances sont fixées dans `requirements.txt`.
 ## Dataset
-Données synthétiques générées par notre équipe .
+Données synthétiques que nous avons générées.
 Source : [générateur Python](https://github.com/kbenaicha/Big_data_ing5_project-/blob/main/src/generate_data.py).
 Taille brute : **2 356 475 octets (2,36 Mo)**, pour **30 300 lignes**.
 
 Une ligne représente une ligne de commande. Colonnes :
 `order_line_id`, `order_id`, `order_date`, `product_id`, `category`,
 `quantity`, `unit_price`, `discount_rate`, `status`, `region`.
-Des anomalies existante  permettent d’évaluer le nettoyage.
+des anomalies existante  permettent d’évaluer le nettoyage.
 
 ## Problématique
+Notre problématique est la suivante :
 Quelles catégories génèrent le plus de chiffre d’affaires net ?
 Quelles catégories présentent les taux de retour les plus élevés ?
 Comment le nettoyage affecte-t-il les indicateurs globaux ?
 
 ## Chemins S3
-on a préfére travaille sur un seule espace de travaille pour ne pas redondonée le travail : 
+nous avons préféré travailler majoritairement sur un seul espace de travail pour des raisons de dysfonctionnement d'onyxia : 
 - Bucket : `user-k-benaicha-ece`
 - Données brutes : `s3://user-k-benaicha-ece/bigdata_project/Raw/`
 - Données traitées et résultats :
   `s3://user-k-benaicha-ece/bigdata_project/processed/`
 
 ## Reproduction
+Les étapes à suivre sont les suivantes :
 1. Cloner le dépôt et installer les dépendances :
    git clone https://github.com/kbenaicha/Big_data_ing5_project-.git
    cd Big_data_ing5_project-
